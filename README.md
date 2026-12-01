@@ -494,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0099-recover-binary-search-tree) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0199-binary-tree-right-side-view](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0508-most-frequent-subtree-sum](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0508-most-frequent-subtree-sum) |
@@ -520,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0099-recover-binary-search-tree) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0130-surrounded-regions](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0130-surrounded-regions) |
+| [0199-binary-tree-right-side-view](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0210-course-schedule-ii) |
@@ -564,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0099-recover-binary-search-tree) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0199-binary-tree-right-side-view](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0508-most-frequent-subtree-sum](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0508-most-frequent-subtree-sum) |
@@ -588,6 +591,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0127-word-ladder](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0130-surrounded-regions) |
+| [0199-binary-tree-right-side-view](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0210-course-schedule-ii) |
