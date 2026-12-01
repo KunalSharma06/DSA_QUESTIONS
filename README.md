@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0055-jump-game) |
@@ -409,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0075-sort-colors) |
@@ -888,6 +890,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0090-subsets-ii) |
 ## Counting
