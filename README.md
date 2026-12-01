@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0213-house-robber-ii) |
+| [0216-combination-sum-iii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0216-combination-sum-iii) |
 | [0238-product-of-array-except-self](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0239-sliding-window-maximum) |
 | [0289-game-of-life](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0289-game-of-life) |
@@ -893,6 +894,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0216-combination-sum-iii) |
 ## Counting
 |  |
 | ------- |
