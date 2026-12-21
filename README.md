@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0216-combination-sum-iii) |
+| [0221-maximal-square](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0221-maximal-square) |
 | [0238-product-of-array-except-self](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0239-sliding-window-maximum) |
 | [0289-game-of-life](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0289-game-of-life) |
@@ -637,6 +638,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0322-coin-change) |
 | [0397-integer-replacement](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0397-integer-replacement) |
@@ -859,6 +861,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0074-search-a-2d-matrix) |
 | [0130-surrounded-regions](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0200-number-of-islands) |
+| [0221-maximal-square](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0221-maximal-square) |
 | [0289-game-of-life](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0289-game-of-life) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0542-01-matrix](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0542-01-matrix) |
