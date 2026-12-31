@@ -1110,6 +1110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/0802-find-eventual-safe-states) |
+| [1791-find-center-of-star-graph](https://github.com/KunalSharma06/DSA_QUESTIONS/tree/master/1791-find-center-of-star-graph) |
 ## Monotonic Queue
 |  |
 | ------- |
